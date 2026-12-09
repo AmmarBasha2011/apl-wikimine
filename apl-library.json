@@ -1,20 +1,20 @@
 {
-  "name": "wikimine",
-  "package": "wikimine",
-  "version": "1.0.0",
-  "title": "مكتبة wikimine — مكتبة wikimine للغة APL للغة APL",
-  "description": "مكتبة wikimine للغة APL. كلمات عربية للغة APL تلف حزمة wikimine.",
-  "entry": "wikimine_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wikimine"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wikimine"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wikimine"
+ "name": "wikimine",
+ "package": "wikimine",
+ "version": "1.0.0",
+ "title": "مكتبة wikimine للغة APL",
+ "description": "مكتبة wikimine للغة APL. كلمات عربية للغة APL تلف حزمة wikimine.",
+ "entry": "wikimine_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wikimine"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wikimine"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wikimine"
 }
